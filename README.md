@@ -1,6 +1,6 @@
 # Olá, eu sou Pedro Gomes 👋
 
-## Analista de Sistemas em formação
+## Analista de Sistemas | ADS | SQL | APIs | Automação
 
 Atualmente estou no último período de Análise e Desenvolvimento de Sistemas e atuo como estagiário na área de Sistemas/TI.
 
