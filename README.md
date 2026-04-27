@@ -2,34 +2,48 @@
 
 ## Analista de Sistemas em formação
 
-Estou no último período de Análise e Desenvolvimento de Sistemas e atualmente atuo como estagiário na área de Sistemas/TI.
+Atualmente estou no último período de Análise e Desenvolvimento de Sistemas e atuo como estagiário na área de Sistemas/TI.
 
-Tenho experiência com SQL, banco de dados, APIs, automação de processos, suporte técnico, atendimento de chamados e levantamento de requisitos, além de apoio em melhorias de sistemas e projetos internos.
+Tenho experiência com SQL, banco de dados, APIs, automação de processos, suporte técnico, atendimento de chamados, levantamento de requisitos e apoio em melhorias de sistemas e projetos internos.
 
-Gosto de tecnologia aplicada na prática, buscando sempre soluções que melhorem processos e tornem o dia a dia mais eficiente.
+Busco crescimento profissional na área de Tecnologia, com foco em Analista de Sistemas, contribuindo com soluções que gerem resultado e melhoria contínua.
 
 ---
 
 ## Tecnologias
 
-* SQL
-* Banco de Dados
-* APIs REST
-* Automação
-* Git e GitHub
-* Suporte Técnico
-* Levantamento de Requisitos
-* Melhoria de Processos
+![SQL](https://img.shields.io/badge/SQL-Banco_de_Dados-blue)
+![APIs](https://img.shields.io/badge/API-REST-green)
+![Python](https://img.shields.io/badge/Python-Automacao-yellow)
+![Git](https://img.shields.io/badge/Git-GitHub-black)
+![Java](https://img.shields.io/badge/Java-Backend-orange)
+![Processos](https://img.shields.io/badge/Processos-Melhoria-important)
 
 ---
 
-## Objetivo
+## Projetos em destaque
 
-Busco crescer profissionalmente na área de Tecnologia, com foco em Analista de Sistemas, contribuindo com desenvolvimento, organização de processos e soluções que gerem resultado.
+* Sistema de Chamados (Help Desk)
+* API REST para gerenciamento de usuários
+* Automação de processos com Python
+* Projeto SQL com consultas, joins e procedures
+* Dashboard administrativo com relatórios
+* Controle de estoque e gestão interna
+
+---
+
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pedrogomesbti\&show_icons=true\&theme=tokyonight)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pedrogomesbti\&layout=compact\&theme=tokyonight)
 
 ---
 
 ## Contato
 
-LinkedIn: https://www.linkedin.com/in/pedro-gomes-8b376528a
-Email: pedrogomesbti@gmail.com
+LinkedIn:
+https://www.linkedin.com/in/pedro-gomes-8b376528a
+
+Email:
+[pedrogomesbti@gmail.com](mailto:pedrogomesbti@gmail.com)
