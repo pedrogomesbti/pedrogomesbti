@@ -14,9 +14,7 @@ Busco crescimento profissional na área de Tecnologia, com foco em Analista de S
 
 ![SQL](https://img.shields.io/badge/SQL-Banco_de_Dados-blue)
 ![APIs](https://img.shields.io/badge/API-REST-green)
-![Python](https://img.shields.io/badge/Python-Automacao-yellow)
 ![Git](https://img.shields.io/badge/Git-GitHub-black)
-![Java](https://img.shields.io/badge/Java-Backend-orange)
 ![Processos](https://img.shields.io/badge/Processos-Melhoria-important)
 
 ---
@@ -25,7 +23,6 @@ Busco crescimento profissional na área de Tecnologia, com foco em Analista de S
 
 * Sistema de Chamados (Help Desk)
 * API REST para gerenciamento de usuários
-* Automação de processos com Python
 * Projeto SQL com consultas, joins e procedures
 * Dashboard administrativo com relatórios
 * Controle de estoque e gestão interna
